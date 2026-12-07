@@ -1,0 +1,54 @@
+name: Request a Provider
+description: Request a new API provider definition for Hedwig ("please add X"). React with 👍 to upvote priority.
+title: "[Provider]: "
+labels: ["provider-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Warning:** Never paste real API keys, tokens, or secrets in this issue or in screenshots.
+        > React with **👍** on existing requests instead of opening duplicates.
+
+  - type: input
+    id: provider_name
+    attributes:
+      label: Provider Name
+      description: Official name of the service or API provider.
+      placeholder: e.g. Together AI
+    validations:
+      required: true
+
+  - type: input
+    id: docs_url
+    attributes:
+      label: Official API Documentation URL
+      description: Must be an official https:// documentation link showing the authentication header and endpoint.
+      placeholder: https://docs.together.ai/reference/models-list
+    validations:
+      required: true
+
+  - type: input
+    id: validation_url
+    attributes:
+      label: Lightweight GET Validation Endpoint (optional)
+      description: A non-inference, read-only https:// GET endpoint (e.g. /v1/models or /v1/user) with no key in the URL.
+      placeholder: https://api.together.xyz/v1/models
+    validations:
+      required: false
+
+  - type: input
+    id: env_var
+    attributes:
+      label: Standard Environment Variable Name (optional)
+      placeholder: TOGETHER_API_KEY
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (Auth Header / Expected Status)
+      description: Mention the header name/prefix (e.g. Authorization: Bearer) and expected HTTP status if known.
+      placeholder: "Header: Authorization: Bearer <key>, Expected status: 200"
+    validations:
+      required: false

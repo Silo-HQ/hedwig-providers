@@ -1,0 +1,10 @@
+{
+  "name": "Anthropic",
+  "envVar": "ANTHROPIC_API_KEY",
+  "color": "#D97757",
+  "validationUrl": "https://api.anthropic.com/v1/models",
+  "headerName": "x-api-key",
+  "headerPrefix": "",
+  "expectedStatus": 200,
+  "docsUrl": "https://docs.anthropic.com/en/api/models-list"
+}

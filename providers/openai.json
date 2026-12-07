@@ -1,0 +1,10 @@
+{
+  "name": "OpenAI",
+  "envVar": "OPENAI_API_KEY",
+  "color": "#10A37F",
+  "validationUrl": "https://api.openai.com/v1/models",
+  "headerName": "Authorization",
+  "headerPrefix": "Bearer ",
+  "expectedStatus": 200,
+  "docsUrl": "https://platform.openai.com/docs/api-reference/models/list"
+}

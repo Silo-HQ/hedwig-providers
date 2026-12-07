@@ -1,0 +1,10 @@
+{
+  "name": "GitHub",
+  "envVar": "GITHUB_TOKEN",
+  "color": "#24292F",
+  "validationUrl": "https://api.github.com/user",
+  "headerName": "Authorization",
+  "headerPrefix": "Bearer ",
+  "expectedStatus": 200,
+  "docsUrl": "https://docs.github.com/en/rest/users/users#get-the-authenticated-user"
+}
